@@ -1,0 +1,6 @@
+{
+  "name": "Vishwasity",
+  "description": "Vishwasity — Complete Student Learning Platform and Private Administrative Control Center with real-time synchronization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
